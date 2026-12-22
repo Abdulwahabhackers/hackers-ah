@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>404 | HACKERS AH</title>
+  <style>
+    /* صفحة الخطأ — مستقلة تمامًا وتعمل بدون أي ملفات خارجية */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { min-height: 100svh; display: grid; place-items: center; background: #04060c; color: #e8eef7; font-family: "Tajawal", "Segoe UI", Tahoma, sans-serif; text-align: center; padding: 1.5rem; }
+    .code { font-family: "Orbitron", monospace; font-size: clamp(4rem, 18vw, 8rem); font-weight: 900; background: linear-gradient(135deg, #00ff9d, #22d3ee); -webkit-background-clip: text; background-clip: text; color: transparent; direction: ltr; }
+    h1 { font-size: 1.3rem; margin-block: 0.8rem; }
+    p { color: #94a3b8; margin-bottom: 2rem; }
+    .row { display: flex; gap: 0.8rem; justify-content: center; flex-wrap: wrap; }
+    a, button { display: inline-block; padding: 0.8rem 1.6rem; border-radius: 12px; font-weight: 700; font-size: 1rem; text-decoration: none; cursor: pointer; border: 0; font-family: inherit; }
+    .home { background: linear-gradient(135deg, #00ff9d, #22d3ee); color: #03130c; }
+    .back { background: transparent; color: #e8eef7; border: 1px solid rgba(148, 163, 184, 0.3); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="code">404</div>
+    <h1>الصفحة غير موجودة — Page Not Found</h1>
+    <p>يبدو أن الرابط الذي تبحث عنه غير صحيح أو تم نقله.<br>The page you are looking for does not exist.</p>
+    <div class="row">
+      <a class="home" href="./">العودة للرئيسية — Home</a>
+      <button class="back" type="button" onclick="history.back()">رجوع — Back</button>
+    </div>
+  </main>
+</body>
+</html>
